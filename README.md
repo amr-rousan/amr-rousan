@@ -1,6 +1,6 @@
 # Hi, I'm Amr 👋
 
-Computer Science student at University of the People, coming from years in operations: I've set up POS systems for 4 retail stores, managed inventory and purchasing, and run my own businesses.
+Incoming Computer Science student, coming from years in operations: I've set up POS systems for 4 retail stores, managed inventory and purchasing, and run my own businesses.
 
 🔨 **Currently learning:** Python and CS fundamentals
 
